@@ -1,0 +1,27 @@
+[
+  {
+    "class_id": 0,
+    "label": "Adho Mukha Svanasana",
+    "display_name": "下犬式"
+  },
+  {
+    "class_id": 1,
+    "label": "Phalakasana",
+    "display_name": "棒式"
+  },
+  {
+    "class_id": 2,
+    "label": "Virabhadrasana Two",
+    "display_name": "戰士二式"
+  },
+  {
+    "class_id": 3,
+    "label": "Vrksasana",
+    "display_name": "樹式"
+  },
+  {
+    "class_id": 4,
+    "label": "Utkatasana",
+    "display_name": "椅子式"
+  }
+]

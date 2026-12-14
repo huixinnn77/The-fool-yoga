@@ -1,0 +1,25 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#230;&#156;&#136;&#228;&#184;&#139;&#229;&#186;&#173;&#233;&#153;&#162; Moonlit Garden">
+<g clip-path="url(#clip0_0_4)">
+<rect width="128" height="128" rx="64" fill="url(#paint0_linear_0_4)"/>
+<circle id="&#230;&#156;&#136;&#228;&#186;&#174;" cx="35.2" cy="35.2" r="16" fill="#F3ECD8"/>
+<circle id="&#233;&#155;&#178;&#229;&#189;&#177;" cx="46.4" cy="28.8" r="14.4" fill="#5A5272"/>
+<circle id="&#231;&#129;&#140;&#230;&#156;&#168;" cx="19.2" cy="124.8" r="32" fill="#3D3752"/>
+<circle id="&#231;&#129;&#140;&#230;&#156;&#168;_2" cx="57.6" cy="131.2" r="28.8" fill="#3D3752"/>
+<circle id="&#231;&#129;&#140;&#230;&#156;&#168;_3" cx="107.2" cy="123.2" r="36.8" fill="#3D3752"/>
+<circle id="&#232;&#138;&#177;" cx="28.16" cy="98.56" r="2.56" fill="#EAD9E4"/>
+<circle id="&#232;&#138;&#177;_2" cx="63.36" cy="112.96" r="2.56" fill="#EAD9E4"/>
+<circle id="&#232;&#138;&#177;_3" cx="98.56" cy="100.16" r="2.56" fill="#EAD9E4"/>
+<circle id="&#232;&#138;&#177;_4" cx="112.96" cy="116.16" r="2.56" fill="#EAD9E4"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="64" y1="0" x2="64" y2="128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4D4664"/>
+<stop offset="1" stop-color="#A89CB8"/>
+</linearGradient>
+<clipPath id="clip0_0_4">
+<rect width="128" height="128" rx="64" fill="white"/>
+</clipPath>
+</defs>
+</svg>

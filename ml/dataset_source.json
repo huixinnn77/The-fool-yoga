@@ -1,0 +1,23 @@
+{
+  "dataset_name": "Yoga Posture Dataset",
+  "dataset_url": "https://www.kaggle.com/datasets/tr1gg3rtrash/yoga-posture-dataset",
+  "reference_notebook_url": "https://www.kaggle.com/code/vencerlanz09/yoga-pose-classification-using-cnn-mobilenetv3",
+  "license_status": "reported_on_dataset_page",
+  "license_name": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "local_audit": {
+    "original_files": 2756,
+    "unique_file_contents": 2727,
+    "clean_files": 2715,
+    "excluded_same_label_duplicates": 17,
+    "excluded_conflicting_files": 24,
+    "conflicting_groups": 12
+  },
+  "selected_labels": [
+    "Adho Mukha Svanasana",
+    "Phalakasana",
+    "Virabhadrasana Two",
+    "Vrksasana",
+    "Utkatasana"
+  ]
+}

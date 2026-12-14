@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#230;&#153;&#154;&#233;&#156;&#158; Sunset Glow">
+<g clip-path="url(#clip0_0_14)">
+<rect width="128" height="128" rx="64" fill="url(#paint0_linear_0_14)"/>
+<circle id="&#229;&#164;&#149;&#233;&#153;&#189;" cx="91.2" cy="57.6" r="19.2" fill="#FBE6BD"/>
+<ellipse id="&#233;&#129;&#160;&#229;&#177;&#177;" cx="35.2" cy="124.8" rx="67.2" ry="41.6" fill="#9A5A3E"/>
+<ellipse id="&#232;&#191;&#145;&#229;&#177;&#177;" cx="112" cy="134.4" rx="73.6" ry="41.6" fill="#75432F"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_14" x1="64" y1="0" x2="64" y2="128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F2CF9B"/>
+<stop offset="1" stop-color="#B5714A"/>
+</linearGradient>
+<clipPath id="clip0_0_14">
+<rect width="128" height="128" rx="64" fill="white"/>
+</clipPath>
+</defs>
+</svg>

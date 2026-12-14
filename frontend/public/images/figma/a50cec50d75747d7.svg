@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#230;&#157;&#190;&#230;&#158;&#151;&#229;&#141;&#136;&#229;&#190;&#140; Pine Afternoon">
+<g clip-path="url(#clip0_0_43)">
+<rect width="128" height="128" rx="64" fill="url(#paint0_linear_0_43)"/>
+<circle id="&#233;&#153;&#189;&#229;&#133;&#137;" cx="35.2" cy="32" r="12.8" fill="#F7EFC4"/>
+<path id="&#230;&#157;&#190;&#230;&#168;&#185;" d="M14.4 54.4L32.4133 109.6H-3.61333L14.4 54.4Z" fill="#6B8862"/>
+<path id="&#230;&#157;&#190;&#230;&#168;&#185;_2" d="M104 48L122.013 103.2H85.9867L104 48Z" fill="#6B8862"/>
+<path id="&#230;&#157;&#190;&#230;&#168;&#185;_3" d="M36.8 73.6L54.8133 128.8H18.7867L36.8 73.6Z" fill="#4F6B50"/>
+<path id="&#230;&#157;&#190;&#230;&#168;&#185;_4" d="M81.6 80L99.6133 135.2H63.5867L81.6 80Z" fill="#3B543F"/>
+<path id="&#230;&#157;&#190;&#230;&#168;&#185;_5" d="M120 70.4L138.013 125.6H101.987L120 70.4Z" fill="#4F6B50"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_43" x1="64" y1="0" x2="64" y2="128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E6E6C8"/>
+<stop offset="1" stop-color="#7D9671"/>
+</linearGradient>
+<clipPath id="clip0_0_43">
+<rect width="128" height="128" rx="64" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,46 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+.venv/
+.venv-inference/
+.pytest_cache/
+
+# Local training data and generated reports
+/ml/yoga-posture-dataset/
+/ml/models/
+/ml/runs/
+/ml/five_pose_v1/*
+!/ml/five_pose_v1/classes.json
+!/ml/five_pose_v1/model_config.json
+!/ml/five_pose_v1/yuren_five_pose.keras
+
+
+# Local demo tools and generated dataset inventories
+/demo_journal.py
+/ml/dataset_manifest.csv
+/ml/prepared/
+
+# Secrets, local databases and backups
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.dump
+*.sql.gz
+*.bak
+*.before-*
+*.log
+.envrc
+.cloudflared/
+demo-access.txt
+*.py[cod]
+.venv*/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

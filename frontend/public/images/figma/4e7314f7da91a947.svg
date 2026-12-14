@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#230;&#189;&#174;&#233;&#150;&#147;&#229;&#184;&#182; Tidal Shore">
+<g clip-path="url(#clip0_0_19)">
+<rect width="128" height="128" rx="64" fill="url(#paint0_linear_0_19)"/>
+<circle id="&#229;&#164;&#170;&#233;&#153;&#189;" cx="94.4" cy="30.4" r="11.2" fill="#F5EFDC"/>
+<ellipse id="&#230;&#181;&#170;" cx="57.6" cy="108.8" rx="96" ry="35.2" fill="#7FABB0"/>
+<ellipse id="&#230;&#181;&#170;_2" cx="73.6" cy="126.4" rx="96" ry="35.2" fill="#4F8390"/>
+<ellipse id="&#230;&#181;&#170;_3" cx="89.6" cy="144" rx="96" ry="35.2" fill="#2F5A68"/>
+</g>
+<rect x="2" y="2" width="124" height="124" rx="62" stroke="#635947" stroke-width="4"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_19" x1="64" y1="0" x2="64" y2="128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CFE3E4"/>
+<stop offset="1" stop-color="#3F7180"/>
+</linearGradient>
+<clipPath id="clip0_0_19">
+<rect width="128" height="128" rx="64" fill="white"/>
+</clipPath>
+</defs>
+</svg>
